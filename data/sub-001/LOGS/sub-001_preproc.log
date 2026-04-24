@@ -1,0 +1,64 @@
+[2026-04-13 05:13:11] ===== PREPROC START sub-001 =====
+[2026-04-13 05:13:11] Experiment: exp01
+[2026-04-13 05:13:11] Out Prefix: 26BB_62_
+[2026-04-13 05:13:11] Output Root: /cifs/seminowicz/eegPainDatasets/CNED/da-analysis/26ByBiosemi/preproc/sub-001
+[2026-04-13 05:13:11] Raw File: /cifs/seminowicz/eegPainDatasets/CNED/26ByBiosemi/sub-001/eeg/sub-001_task-26ByBiosemi_eeg.bdf
+[2026-04-13 05:13:11] RawPath class = char | isstring = 0
+[2026-04-13 05:13:18] [MONTAGE][DEBUG] P.RESOURCE = "/cifs/seminowicz/eegPainDatasets/CNED/da-analysis/26ByBiosemi/resource"
+[2026-04-13 05:13:18] [MONTAGE][DEBUG] cfg.exp.montage.csv = "/home/UWO/darsenea/Documents/GitHub/pain-alpha-dynamics/montage_biosemi64_AB_to_1020_v1.csv"
+[2026-04-13 05:13:18] [MONTAGE][DEBUG] csvPath (after trim) = "/home/UWO/darsenea/Documents/GitHub/pain-alpha-dynamics/montage_biosemi64_AB_to_1020_v1.csv"
+[2026-04-13 05:13:18] [MONTAGE][DEBUG] csvPath2 (P.RESOURCE + csv) = "/cifs/seminowicz/eegPainDatasets/CNED/da-analysis/26ByBiosemi/resource/home/UWO/darsenea/Documents/GitHub/pain-alpha-dynamics/montage_biosemi64_AB_to_1020_v1.csv"
+[2026-04-13 05:13:18] [MONTAGE][DEBUG] Files in P.RESOURCE = "., .., .~lock.montage_biosemi64_AB_to_1020_v1.csv#, montage_biosemi64_AB_to_1020_v1.csv, participants.tsv, participants_singletrial_26ByBiosemi.csv, standard-10-5-cap385.elp"
+[2026-04-13 05:13:18] [DEBUG] nbchan before AB-select = 64
+[2026-04-13 05:13:18] [DEBUG] First 20 labels: A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20
+[2026-04-13 05:13:18] [DEBUG] Present A chans: A1, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A2, A20, A21, A22, A23, A24, A25, A26, A27, A28, A29, A3, A30, A31, A32, A4, A5, A6, A7, A8, A9
+[2026-04-13 05:13:18] [DEBUG] Present B chans: B1, B10, B11, B12, B13, B14, B15, B16, B17, B18, B19, B2, B20, B21, B22, B23, B24, B25, B26, B27, B28, B29, B3, B30, B31, B32, B4, B5, B6, B7, B8, B9
+[2026-04-13 05:13:18] [MONTAGE] Selected A1-32 & B1-32 only. nbchan = 64
+[2026-04-13 05:13:18] [MONTAGE] Relabel complete from CSV: /home/UWO/darsenea/Documents/GitHub/pain-alpha-dynamics/montage_biosemi64_AB_to_1020_v1.csv
+[2026-04-13 05:13:19] [MONTAGE] Applied coord lookup from ELP: /cifs/seminowicz/eegPainDatasets/CNED/da-analysis/26ByBiosemi/resource/standard-10-5-cap385.elp
+[2026-04-13 05:13:19] Loaded chanlocs from ELP: /cifs/seminowicz/eegPainDatasets/CNED/da-analysis/26ByBiosemi/resource/standard-10-5-cap385.elp
+[2026-04-13 05:13:19] [RNG] rng(1, twister)
+[2026-04-13 05:13:20] [FILTER] fir hp = 0.500 lp = 40.000
+[2026-04-13 05:13:25] [SAVE] /cifs/seminowicz/eegPainDatasets/CNED/da-analysis/26ByBiosemi/preproc/sub-001/01_filter/26BB_62_001_fir.set
+[2026-04-13 05:13:26] [NOTCH] f0 = 60 bw = 2
+[2026-04-13 05:13:28] [SAVE] /cifs/seminowicz/eegPainDatasets/CNED/da-analysis/26ByBiosemi/preproc/sub-001/02_notch/26BB_62_001_fir_notch60.set
+[2026-04-13 05:13:29] [RESAMPLE] 1024 -> 500 Hz
+[2026-04-13 05:13:30] [SAVE] /cifs/seminowicz/eegPainDatasets/CNED/da-analysis/26ByBiosemi/preproc/sub-001/03_resample/26BB_62_001_fir_notch60_rs500.set
+[2026-04-13 05:13:31] [REREF] mode = average
+[2026-04-13 05:13:31] [SAVE] /cifs/seminowicz/eegPainDatasets/CNED/da-analysis/26ByBiosemi/preproc/sub-001/04_reref/26BB_62_001_fir_notch60_rs500_reref.set
+[2026-04-13 05:13:31] [INITREJ] Suggesting bad channels + manual spherical interpolation.
+[2026-04-13 05:13:42] [INITREJ] Channel PSD metrics saved (CSV + topos).
+[2026-04-13 05:13:54] [INITREJ] Saved QC plots to LOGS.
+[2026-04-13 05:13:54] [INITREJ] Suggested bad channels: [15 17 23 24 52]
+[2026-04-13 05:13:54]   - Ch 15 (T7): probability z > 5 (pop_rejchan) + kurtosis z > 5
+[2026-04-13 05:13:54]   - Ch 17 (CP5): probability z > 5 (pop_rejchan) + kurtosis z > 5
+[2026-04-13 05:13:54]   - Ch 23 (P7): probability z > 5 (pop_rejchan) + kurtosis z > 5
+[2026-04-13 05:13:54]   - Ch 24 (P9): probability z > 5 (pop_rejchan) + kurtosis z > 5
+[2026-04-13 05:13:54]   - Ch 52 (T8): probability z > 5 (pop_rejchan) + kurtosis z > 5
+[2026-04-13 05:14:49] [INITREJ] Interpolating channels (spherical): [15 17 23 24 52]
+[2026-04-13 05:14:49] [SAVE] /cifs/seminowicz/eegPainDatasets/CNED/da-analysis/26ByBiosemi/preproc/sub-001/05_initrej/26BB_62_001_fir_notch60_rs500_reref_initrej.set
+[2026-04-13 05:14:50] [ICA] method = runica
+[2026-04-13 05:14:50] [ICA-TRAIN] Detecting bad segments (thr = 150.0 uV) for training copy.
+[2026-04-13 05:14:50] [ICA-TRAIN] Detected 2 intervals (12.29% of samples).
+[2026-04-13 05:14:54] [ICA-TRAIN] Keeping all segments (manual decision).
+[2026-04-13 05:20:15] [ICA] icatype = runica extended = 1
+[2026-04-13 05:20:15] [ICA] Trained on FULL. badseg_removed = 0 intervals = 2 pct = 12.29
+[2026-04-13 05:20:21] [ICQC] Saved IC QC packets to QC.
+[2026-04-13 05:20:22] [ICEMT] Per-IC PSD summary (suggested ICs):
+[2026-04-13 05:20:22]   IC 6 | peak = NaN Hz | d = 4.79e+00 t = 0.82 a = 0.34 b = 0.52 g = 0.20 | HF = 0.07 | line = 0.198
+[2026-04-13 05:20:22]   IC 8 | peak = NaN Hz | d = 2.35e+00 t = 0.40 a = 0.24 b = 0.78 g = 0.44 | HF = 0.28 | line = 0.204
+[2026-04-13 05:20:22] [ICMET] Logged PSD metrics + wrote CSV.
+[2026-04-13 05:20:34] [ICREJ] Removing ICs: [6 8]
+[2026-04-13 05:20:34] [SAVE] /cifs/seminowicz/eegPainDatasets/CNED/da-analysis/26ByBiosemi/preproc/sub-001/06_ica/26BB_62_001_fir_notch60_rs500_reref_initrej_ica_iclabel.set
+[2026-04-13 05:20:34] [EPOCH] events = 54 window = [-1.000 2.000] sec
+[2026-04-13 05:20:34] [EVENTS] Unique event types: [EVENTS] Unique event types: 54, 64
+[2026-04-13 05:20:34]   [EVENTS] 54: 16
+[2026-04-13 05:20:34]   [EVENTS] 64: 14
+[2026-04-13 05:20:34] [EVENTS] Will epoch on "54" (n = 16)
+[2026-04-13 05:20:35] [EPOCH] Wrote epoch metadata CSV: /cifs/seminowicz/eegPainDatasets/CNED/da-analysis/26ByBiosemi/preproc/sub-001/07_epoch/sub-001_epoch_metadata.csv
+[2026-04-13 05:20:35] [SAVE] /cifs/seminowicz/eegPainDatasets/CNED/da-analysis/26ByBiosemi/preproc/sub-001/07_epoch/26BB_62_001_fir_notch60_rs500_reref_initrej_ica_iclabel_epoch.set
+[2026-04-13 05:20:35] [BASELINE] window = [-0.500 0.000] sec
+[2026-04-13 05:20:35] [SAVE] /cifs/seminowicz/eegPainDatasets/CNED/da-analysis/26ByBiosemi/preproc/sub-001/08_base/26BB_62_001_fir_notch60_rs500_reref_initrej_ica_iclabel_epoch_base.set
+[2026-04-13 05:20:35] [HILBERT] Band = [8 10] Hz nChan = 64 nTrials = 16 stimOnsetIdx = 501
+[2026-04-13 05:20:36] [HILBERT] Saved -> /cifs/seminowicz/eegPainDatasets/CNED/da-analysis/26ByBiosemi/preproc/sub-001/09_hilbert/sub-001_hilbert_phase.mat
+[2026-04-13 05:20:36] ===== PREPROC DONE sub-001 =====
